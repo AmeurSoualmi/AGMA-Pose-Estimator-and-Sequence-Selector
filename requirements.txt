@@ -1,0 +1,16 @@
+# What the application needs to run (no PyTorch).
+numpy
+opencv-python
+pandas
+openpyxl
+PyQt5>=5.15
+pyqtgraph
+yacs
+PyYAML
+imageio-ffmpeg
+# ONNX Runtime: pick the one for your computer
+#   Windows (any GPU, or CPU):  onnxruntime-directml
+#   NVIDIA GPU on Linux:        onnxruntime-gpu
+#   Mac, or CPU only:           onnxruntime
+onnxruntime-directml; sys_platform == "win32"
+onnxruntime; sys_platform != "win32"

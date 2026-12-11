@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Models (downloaded / generated, too big for git)
+models/*.pth
+models/*.onnx
+
+# Test videos and results next to the repo
+/*.avi
+/*.mp4
+/*.mov
+/*.mkv
+/*_Sequences/
+Pose_estimations/
+
+# Packaging (kept locally, not in git) and its output
+build/
+dist/
+packaging/

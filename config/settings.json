@@ -1,0 +1,11 @@
+{
+  "device": "auto",
+  "detection_threshold": 0.4,
+  "detection_overlap": 0.4,
+  "batch_size": 4,
+  "ui_refresh_seconds": 0.05,
+  "movement_min_confidence": 0.2,
+  "movement_min_visible_joints": 6,
+  "movement_smoothing_seconds": 3,
+  "exact_cuts": true
+}
